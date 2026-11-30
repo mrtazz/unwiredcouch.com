@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="cache-control" content="no-cache"/>
+    <meta http-equiv="pragma" content="no-cache"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    
+
+
+
+<link   rel="stylesheet"
+        href="../../css/style.min.d007196be0a488024a8ff3950c1d24d7cc642808b82bcd9db9c486384e1434d3.css"
+        integrity="sha256-0AcZa&#43;CkiAJKj/OVDB0k18xkKAi4K82ducSGOE4UNNM="
+        type="text/css"
+        media="screen">
+
+<link   rel="stylesheet"
+        href="../../css/mobile.min.9d1271f82d33327493aaf7c1818ceac101a822559d694bd14a222d686e28c391.css"
+        integrity="sha256-nRJx&#43;C0zMnSTqvfBgYzqwQGoIlWdaUvRSiItaG4ow5E="
+        type="text/css"
+        media="handheld, only screen and (max-device-width: 960px)">
+
+    <link href="https://unwiredcouch.com/atom.xml" type="application/atom+xml" rel="alternate" title="unwiredcouch.com: All Posts" />
+    
+    
+
+    <title>Migrating away from 1Password on unwiredcouch.com</title>
+    
+    
+    
+
+  </head>
+  <body>
+    <div class="mainwrapper">
+
+    <header class="header">
+  <a class="gravatar hidemobile" href="../../">
+    <img
+      src="../../images/gravatar.jpg"
+      height="50" width="50" class="avatar" alt="gravatar image" />
+  </a>
+  <nav class="menu">
+    <ul>
+      <li><a href="../../posts">Writing</a></li>
+      <li><a href="../../reading">Reading</a></li>
+      <li><a href="../../art">Art</a></li>
+      <li><a href="../../setup">Setup</a></li>
+      <li><a href="../../about.html">About</a></li>
+      <li><a rel="me" href="https://chaos.social/@mrtazz">Mastodon</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <main>
+    
+
+<div class="postdateheading"> Nov 30, 2026 </div>
+
+      <div class="post">
+        <h1 class="posttitle"> <a href=""> Migrating away from 1Password </a></h1>
+
+        <p>I downloaded &ldquo;1Password for iPhone&rdquo; (then an app from &ldquo;Agile Web Solutions&rdquo;)
+on September 10th, 2008. I was trying out all the apps for my new iPhone 3G
+that I had just gotten. And 1Password was one of those favorites of everyone.
+I don&rsquo;t remember my setup back then exactly but for a while I ran
+<a href="https://www.acrylicapps.com/wallet/mac/">&ldquo;Wallet&rdquo;</a> as my password manager of choice on then Mac OS X and only
+consolidated to 1Password everywhere in 2012 or so. Starting with the then
+built-in local wifi sync between my iPhone and my laptop. So depending on how
+you want to see it, I was a 1Password user for 14 - 18 years. I&rsquo;m saying &ldquo;was&rdquo;
+because I&rsquo;m not anymore. A couple of months ago they released a very proud
+statement about how they are sponsoring a Linux &ldquo;distribution&rdquo; that is awful
+and hateful in so many ways. I won&rsquo;t repeat all of it here since others have
+done a <a href="https://tante.cc/2026/09/11/power-grab/">much better job detailing it already</a>. I emailed 1Password
+about it and wanted to voice my disagreement as a customer with them and got
+the same canned response that seemingly everyone got. So I decided that
+doesn&rsquo;t work for me and told them that I would cancel my subscription. And
+that&rsquo;s what I did.</p>
+<h2 id="what-now">What now?</h2>
+<p>I had some time before my subscription would run out next summer, but I didn&rsquo;t
+wanna put this one off. And so with that the search started for what I wanna
+use instead to store my passwords. I looked at all the usual suspects like
+<a href="https://www.dashlane.com/">dashlane</a>, <a href="https://bitwarden.com">bitwarden</a>, and also the <a href="https://keepass.info/">keepass</a> app and ecosystem. I
+read the reddits and the blogs and talked to friends about it. I tried to
+weigh things like what a company currently stands for, the flexibility to
+change things when their stance changes, and whether or not there is an option
+to self host parts or all of it. And as I was researching and reading through
+what people were using I realized for myself that I didn&rsquo;t wanna put my
+passwords into another proprietary format and would like to have the option to
+self host the syncing storage. So for me that meant the only real solution was
+to go with the <a href="https://keepass.info/">keepass</a> format.</p>
+<p>And with that the next decision was which clients to use. The most important
+platforms that needed to be supported for me were (and still are) iOS and
+macOS. And from what I had found the strongest contenders with the most active
+user base, maintained status, and information about external security testing
+and assessment there were <a href="https://keepassium.com/">Keepassium</a> and <a href="https://strongboxsafe.com/">Strongbox</a>.
+So I installed the trial versions of both apps to get a feel for how I would
+like them. I exported my whole 1password database to the &ldquo;1pux&rdquo; format, and
+<a href="https://strongbox.reamaze.com/kb/migrate-your-data/move-your-data-from-1password-to-strongbox">imported it via Strongbox</a> into a keepass database. And it
+went pretty smoothly. At first I just used the apps with my actual passwords
+on macOS and a dummy database on iOS because I wasn&rsquo;t sure yet how I felt
+about putting my passwords on iCloud Drive. This was for about a week or so. I
+would default to using either Strongbox or Keepassium whenever I needed a
+password on the laptop and still use 1password on iOS and have some local
+testing databases to try out the apps as well. And slowly I got a feel for the
+apps. With that I decided to try the syncing with some extra security. I
+changed the Keepass database to require a key file in addition to the password
+(out of an abundance of paranoia) and put it on iCloud Drive. By then I had
+mostly settled on Keepassium (more on that later) so I only set the database
+up in there. And then I started using it for real on iOS as well.</p>
+<h2 id="verdict">Verdict</h2>
+<p>Keepassium has been my main password manager for many weeks now. And I have to
+say it&rsquo;s been pretty smooth and I don&rsquo;t really miss 1password. There are some
+minor inconveniences like any passwords despite the main one on an item are no
+longer concealed (shown as *** until you click &ldquo;show&rdquo;). But that&rsquo;s a quick fix
+whenever I see find one of those entries. So I don&rsquo;t mind it that much. The
+other thing is the fact that I now enter my main database password much more
+often because the Touch ID/Face ID integration is mostly on the app level and
+not on the database level. So while I can unlock the app easily, I then still
+have to enter my password to unlock the database. I&rsquo;m sure I can technically
+change that and have the app cache the password for longer. But to be honest I
+don&rsquo;t mind the muscle memory exercises of typing the database password more
+often. And I don&rsquo;t need passwords often enough that it annoys me either.</p>
+<p>Another thing I need to mention in addition is that I don&rsquo;t really use
+passkeys that much. So I have not made any larger attempt to migrate them. I
+decided that I wanted to also test having passkeys and TOTP on a hardware key.
+So I got a new <a href="https://www.yubico.com/product/yubikey-5c-nfc/">Yubikey 5C + NFC</a> for myself and changed some
+passkeys to that. And whenever I find another login where I still have a
+passkey in 1password, I just migrate it then. So that hasn&rsquo;t been a big
+problem for me. I know the keepass format and Keepassium also have passkey
+support, but I just found the prospect of having them on my yubikey more fun.
+I&rsquo;ve also been moving TOTP over to the yubikey as well and kinda really like
+having the option to generate them on the phone or laptop.</p>
+<p>One thing I haven&rsquo;t really bothered with either is family sharing. We&rsquo;ve used
+1Password for that to some extent but not enough that we needed to find a
+solution right away. Presumably a new keepass database file on a shared iCloud
+Drive folder would work pretty well. I&rsquo;m also still considering self hosting
+the sync via WebDAV or something like that (which I have done in the past when
+I used <a href="https://unwiredcouch.com/2014/05/13/omnifocus.html">Omnifocus</a>), but that&rsquo;s also a future me problem.</p>
+<p>And one thing I really like as well is the fact that the database is just one
+file now (2 if you count the key file). So I can more easily integrate it into
+my regular backup flow and know that if the file is included in the right
+location, it&rsquo;s getting backed up as well. And not relying on a company to do
+it properly or have it somewhere in an app folder.</p>
+<p>Overall I have to say I&rsquo;m really happy with the move. Keepassium is nice so
+far and I like the feel of having a database file that I can put somewhere or
+backup without too much being hidden from me. The decision for Keepassium was
+also kind of a coin flip because both Strongbox and Keepassium are really nice
+apps. In the end I went with Keepassium because it seemed a little bit more
+actively maintained and I liked the password copy UX a tiny bit more. But
+honestly I don&rsquo;t think you can go wrong with either one.</p>
+
+
+      </div>
+
+
+    </main>
+
+    <footer class="footer">
+    <ul class="menu-footer">
+      <li><a href="../../imprint.html">Imprint</a></li>
+    </ul>
+</footer>
+
+
+    </div>
+  </body>
+</html>
