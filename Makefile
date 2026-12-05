@@ -77,9 +77,17 @@ assets/images/art/%thumbnail.jpeg: assets/images/art/%original.jpeg
 POSTS_IMAGES_FOLDER     := static/images/posts
 POSTS_IMAGES_ORIGINALS  := $(shell find $(POSTS_IMAGES_FOLDER) -name "*original.jpeg")
 POSTS_IMAGES_LARGE_ONES := $(patsubst $(POSTS_IMAGES_FOLDER)/%original.jpeg,$(POSTS_IMAGES_FOLDER)/%large.jpeg,$(POSTS_IMAGES_ORIGINALS))
+POSTS_IMAGES_MEDIUM_ONES := $(patsubst $(POSTS_IMAGES_FOLDER)/%original.jpeg,$(POSTS_IMAGES_FOLDER)/%medium.jpeg,$(POSTS_IMAGES_ORIGINALS))
+POSTS_IMAGES_SMALL_ONES := $(patsubst $(POSTS_IMAGES_FOLDER)/%original.jpeg,$(POSTS_IMAGES_FOLDER)/%small.jpeg,$(POSTS_IMAGES_ORIGINALS))
 
 $(POSTS_IMAGES_FOLDER)/%large.jpeg: $(POSTS_IMAGES_FOLDER)/%original.jpeg
 	convert $< -resize 500x500^ $@
 
+$(POSTS_IMAGES_FOLDER)/%medium.jpeg: $(POSTS_IMAGES_FOLDER)/%original.jpeg
+	convert $< -resize 350x350^ $@
+
+$(POSTS_IMAGES_FOLDER)/%small.jpeg: $(POSTS_IMAGES_FOLDER)/%original.jpeg
+	convert $< -resize 250x250^ $@
+
 .PHONY: images
-images: $(ART_LARGE_ONES) $(ART_THUMBNAILS) $(POSTS_IMAGES_LARGE_ONES)
+images: $(ART_LARGE_ONES) $(ART_THUMBNAILS) $(POSTS_IMAGES_LARGE_ONES) $(POSTS_IMAGES_MEDIUM_ONES) $(POSTS_IMAGES_SMALL_ONES)
