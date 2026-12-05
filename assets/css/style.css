@@ -230,7 +230,7 @@ div.menu a.avatar {
    margin-bottom: 10px;
 }
 
-ul{
+ul {
   margin-left: 30px;
   margin-bottom: 15px;
 }
@@ -239,6 +239,14 @@ ul{
   margin-left: 30px;
   margin-bottom: 15px;
 }
+
+@media only screen and (min-width: 800px) {
+  div.image_gallery {
+    display: flex;
+    margin: auto;
+  }
+}
+
 
 .post img {
   display:block;
@@ -253,6 +261,7 @@ ul{
 }
 
 .post figure figcaption {
+  margin-top: 10px;
   text-align: center;
 }
 
